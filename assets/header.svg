@@ -1,59 +1,47 @@
-<svg width="1200" height="310" viewBox="0 0 1200 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="330" viewBox="0 0 1200 330" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="310" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#09090B"/>
-      <stop offset="55%" stop-color="#0C0F14"/>
-      <stop offset="100%" stop-color="#09090B"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="85%" cy="20%" r="55%">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
-      <stop offset="50%" stop-color="#10B981" stop-opacity="0.04"/>
-      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1" fill="#27272A" fill-opacity="0.65"/>
+    <pattern id="crosshairs" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M29 30H31M30 29V31" stroke="#373630" stroke-width="1"/>
     </pattern>
-    <linearGradient id="accentLine" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#10B981"/>
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
-    </linearGradient>
   </defs>
 
-  <rect width="1200" height="310" rx="16" fill="url(#bg)"/>
-  <rect width="1200" height="310" rx="16" fill="url(#grid)"/>
-  <rect width="1200" height="310" rx="16" fill="url(#glow)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="308.5" rx="15.25" stroke="#27272A" stroke-width="1.5"/>
+  <!-- Carbon Ink Base -->
+  <rect width="1200" height="330" rx="4" fill="#101010"/>
+  <rect width="1200" height="330" rx="4" fill="url(#crosshairs)" opacity="0.65"/>
 
-  <!-- Top Index Row -->
-  <circle cx="66" cy="56" r="4" fill="#10B981"/>
-  <text x="82" y="61" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2.2">01 / FORWARD DEPLOYED ENGINEER</text>
-  <text x="1136" y="61" text-anchor="end" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.5">CAIRO · KSA · REMOTE</text>
+  <!-- Signature Vermilion Top Rule -->
+  <rect x="0" y="0" width="1200" height="4" fill="#FF5C1B"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="328.5" rx="3.25" stroke="#252521" stroke-width="1.5"/>
 
-  <!-- Main Display Name -->
-  <text x="62" y="148" fill="#FAFAFA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-2.2">Muhammed Mekky</text>
+  <!-- Top Editorial Eyebrow -->
+  <text x="56" y="48" fill="#88877F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="2.2">A LITTLE DIRECTION.   /   INDEPENDENT THINKING.   /   PURPOSEFUL BUILDING.</text>
+  <text x="1144" y="48" text-anchor="end" fill="#FF5C1B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.8">FORWARD DEPLOYED ENGINEER</text>
+  <line x1="56" y1="64" x2="1144" y2="64" stroke="#252521" stroke-width="1"/>
 
-  <!-- Accent Line -->
-  <rect x="64" y="170" width="260" height="2" rx="1" fill="url(#accentLine)"/>
+  <!-- Main Wordmark -->
+  <text x="54" y="156" fill="#EEE9DF" font-family="Impact, 'Arial Narrow', 'Franklin Gothic Heavy', 'Segoe UI Black', Arial, sans-serif" font-size="92" font-weight="900" letter-spacing="-1">MUHAMMED</text>
+  <text x="562" y="156" fill="#FF5C1B" font-family="Impact, 'Arial Narrow', 'Franklin Gothic Heavy', 'Segoe UI Black', Arial, sans-serif" font-size="92" font-weight="900" letter-spacing="-1">MEKKY</text>
 
-  <!-- Signature Tagline -->
-  <text x="64" y="210" fill="#D4D4D8" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" letter-spacing="-0.2">The problem decides the solution.  AI systems, full-stack products &amp; revenue automation.</text>
+  <!-- Right Side Editorial Marks -->
+  <text x="1144" y="114" text-anchor="end" fill="#BAB6AE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.6">ARTIST.</text>
+  <text x="1144" y="134" text-anchor="end" fill="#BAB6AE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.6">PROBLEM SOLVER.</text>
+  <text x="1144" y="154" text-anchor="end" fill="#BAB6AE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.6">STRATEGIST.</text>
+  <text x="1144" y="174" text-anchor="end" fill="#EEE9DF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.6">BUILDER.</text>
 
-  <!-- Minimal Role Pills -->
-  <g transform="translate(64, 238)">
-    <rect width="234" height="34" rx="17" fill="#18181B" stroke="#27272A" stroke-width="1"/>
-    <circle cx="18" cy="17" r="3.5" fill="#10B981"/>
-    <text x="31" y="22" fill="#E4E4E7" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Founder &amp; CTO · ValueChat</text>
+  <!-- Signature Statement -->
+  <text x="56" y="214" fill="#EEE9DF" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="600" letter-spacing="-0.4">The problem <tspan fill="#FFB261">decides</tspan> the solution.</text>
+  <text x="56" y="242" fill="#88877F" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400">I build and ship with company teams. I help agencies win and deliver bigger projects.</text>
 
-    <g transform="translate(248, 0)">
-      <rect width="276" height="34" rx="17" fill="#18181B" stroke="#27272A" stroke-width="1"/>
-      <circle cx="18" cy="17" r="3.5" fill="#60A5FA"/>
-      <text x="31" y="22" fill="#E4E4E7" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Co-Founder &amp; CTO · Next Academy</text>
-    </g>
+  <!-- Bottom Editorial Rule & Roles -->
+  <line x1="56" y1="268" x2="1144" y2="268" stroke="#252521" stroke-width="1"/>
+  <rect x="56" y="286" width="8" height="8" fill="#FF5C1B"/>
+  <text x="74" y="295" fill="#EEE9DF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.2">FOUNDER &amp; CTO · VALUECHAT</text>
 
-    <g transform="translate(538, 0)">
-      <rect width="166" height="34" rx="17" fill="#18181B" stroke="#27272A" stroke-width="1"/>
-      <circle cx="18" cy="17" r="3.5" fill="#A1A1AA"/>
-      <text x="31" y="22" fill="#E4E4E7" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">MEKKY Studios</text>
-    </g>
-  </g>
+  <rect x="336" y="286" width="8" height="8" fill="#FFB261"/>
+  <text x="354" y="295" fill="#EEE9DF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.2">CO-FOUNDER &amp; CTO · NEXT ACADEMY</text>
+
+  <rect x="668" y="286" width="8" height="8" fill="#EEE9DF"/>
+  <text x="686" y="295" fill="#EEE9DF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.2">MEKKY STUDIOS</text>
+
+  <text x="1144" y="295" text-anchor="end" fill="#686158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4">CAIRO · KSA · REMOTE</text>
 </svg>
