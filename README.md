@@ -47,5 +47,9 @@
 </p>
 
 <p align="center">
+  <img src="./assets/contributors.svg" alt="Contributors — Muhammed Mekky (@m2kky) and Antigravity (AI assistant)" width="100%" />
+</p>
+
+<p align="center">
   <sub><strong>MEKKY</strong> — Artist. Problem solver. Strategist. Builder. &nbsp;·&nbsp; Cairo · KSA · Remote</sub>
 </p>

@@ -1,0 +1,28 @@
+<svg width="1200" height="150" viewBox="0 0 1200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="150" fill="#101010"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="148.5" stroke="#262420" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="3" fill="#FF5C1B"/>
+
+  <text x="40" y="38" fill="#8D8981" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="2">CONTRIBUTORS  /  BUILT WITH</text>
+  <line x1="40" y1="52" x2="1160" y2="52" stroke="#22201C" stroke-width="1"/>
+
+  <!-- Contributor 01: Muhammed Mekky -->
+  <g transform="translate(40, 72)">
+    <rect width="540" height="58" fill="#171614" stroke="#2F2C27"/>
+    <rect width="58" height="58" fill="#FF5C1B"/>
+    <text x="29" y="39" text-anchor="middle" fill="#101010" font-family="Impact, 'Arial Narrow', 'Segoe UI Black', Arial, sans-serif" font-size="26" font-weight="900">MM</text>
+    <text x="78" y="26" fill="#EEE9DF" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Muhammed Mekky</text>
+    <text x="78" y="44" fill="#9E988E" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1">AUTHOR · DIRECTION · IDENTITY · CONTENT</text>
+    <text x="524" y="34" text-anchor="end" fill="#FF5C1B" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">@m2kky</text>
+  </g>
+
+  <!-- Contributor 02: Antigravity -->
+  <g transform="translate(620, 72)">
+    <rect width="540" height="58" fill="#EEE9DF"/>
+    <rect width="58" height="58" fill="#101010"/>
+    <path d="M29 14 L42 42 H36 L29 27 L22 42 H16 Z" fill="#FFB261"/>
+    <text x="78" y="26" fill="#101010" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Antigravity</text>
+    <text x="78" y="44" fill="#686158" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1">AI PAIR · RESEARCH · SVG ENGINEERING · PUBLISHING</text>
+    <text x="524" y="34" text-anchor="end" fill="#101010" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">AI ASSISTANT</text>
+  </g>
+</svg>
