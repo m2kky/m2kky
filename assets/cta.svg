@@ -1,0 +1,14 @@
+<svg width="1200" height="134" viewBox="0 0 1200 134" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="134" fill="#EEE9DF"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="132.5" stroke="#CFC7B8" stroke-width="1.5"/>
+  <rect x="0" y="0" width="8" height="134" fill="#FF5C1B"/>
+
+  <text x="48" y="44" fill="#686158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="2">A LITTLE DIRECTION.  ·  INDEPENDENT THINKING.  ·  PURPOSEFUL BUILDING.</text>
+  <text x="48" y="92" fill="#101010" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-1">Got a bottleneck? <tspan fill="#FF5C1B">Let's start with the problem.</tspan></text>
+
+  <!-- Crisp CTA Block -->
+  <rect x="900" y="40" width="256" height="54" fill="#101010"/>
+  <rect x="900" y="40" width="6" height="54" fill="#FF5C1B"/>
+  <text x="1032" y="65" text-anchor="middle" fill="#EEE9DF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4">GROWTH &amp; AI AUDIT</text>
+  <text x="1032" y="83" text-anchor="middle" fill="#FFB261" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">1 WEEK · $250 → BOOK ↗</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg width="1200" height="440" viewBox="0 0 1200 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- CARD 01: ValueChat (Dark Carbon) -->
+  <g transform="translate(0, 0)">
+    <rect width="588" height="210" fill="#101010"/>
+    <rect x="0.75" y="0.75" width="586.5" height="208.5" stroke="#2A2824" stroke-width="1.5"/>
+    <rect x="0" y="0" width="588" height="3" fill="#FF5C1B"/>
+    <text x="32" y="36" fill="#FF5C1B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6">01 / SAAS · FOUNDER &amp; CTO</text>
+    <text x="32" y="78" fill="#EEE9DF" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-1">ValueChat</text>
+    <text x="32" y="108" fill="#9E988E" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">Multi-client AI customer workspace built on Chatwoot.</text>
+    <text x="32" y="129" fill="#9E988E" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">Routing, knowledge libraries, human handoffs &amp; commerce.</text>
+    <!-- Node routing graphic -->
+    <g transform="translate(32, 158)">
+      <rect width="74" height="24" fill="#1B1917" stroke="#33302B"/>
+      <text x="37" y="16" text-anchor="middle" fill="#EEE9DF" font-family="ui-monospace, monospace" font-size="10">INBOX</text>
+      <line x1="74" y1="12" x2="104" y2="12" stroke="#FF5C1B" stroke-width="1.5"/>
+      <rect x="104" width="84" height="24" fill="#FF5C1B"/>
+      <text x="146" y="16" text-anchor="middle" fill="#101010" font-family="ui-monospace, monospace" font-size="10" font-weight="700">AI AGENT</text>
+      <line x1="188" y1="12" x2="218" y2="12" stroke="#FF5C1B" stroke-width="1.5"/>
+      <rect x="218" width="90" height="24" fill="#1B1917" stroke="#33302B"/>
+      <text x="263" y="16" text-anchor="middle" fill="#EEE9DF" font-family="ui-monospace, monospace" font-size="10">SHOPIFY</text>
+      <line x1="308" y1="12" x2="338" y2="12" stroke="#686158" stroke-width="1.5"/>
+      <rect x="338" width="92" height="24" fill="#1B1917" stroke="#33302B"/>
+      <text x="384" y="16" text-anchor="middle" fill="#EEE9DF" font-family="ui-monospace, monospace" font-size="10">HUBSPOT</text>
+    </g>
+  </g>
+
+  <!-- CARD 02: Groovon (Warm Bone Paper) -->
+  <g transform="translate(612, 0)">
+    <rect width="588" height="210" fill="#EEE9DF"/>
+    <rect x="0.75" y="0.75" width="586.5" height="208.5" stroke="#CFC7B8" stroke-width="1.5"/>
+    <text x="32" y="36" fill="#686158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6">02 / DATA PIPELINE · PRODUCTION</text>
+    <text x="32" y="78" fill="#101010" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-1">Groovon</text>
+    <text x="32" y="108" fill="#524D45" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">13-source identity reconciliation &amp; evidence review UI</text>
+    <text x="32" y="129" fill="#524D45" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">across 38,000+ artist profiles in production.</text>
+    <text x="32" y="180" fill="#FF5C1B" font-family="Impact, 'Arial Narrow', 'Segoe UI Black', Arial, sans-serif" font-size="38" font-weight="900">390+ HRS/MO</text>
+    <text x="272" y="176" fill="#686158" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.2">MANUAL WORK SAVED</text>
+  </g>
+
+  <!-- CARD 03: Scarpe & Commerce (Signature Vermilion Orange!) -->
+  <g transform="translate(0, 230)">
+    <rect width="588" height="210" fill="#FF5C1B"/>
+    <text x="32" y="36" fill="#101010" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6">03 / GROWTH &amp; COMMERCE</text>
+    <text x="32" y="78" fill="#101010" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-1">Scarpe × Ditty</text>
+    <text x="32" y="108" fill="#2A1208" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">Shopify Theme App Extension, AI sales receptionist,</text>
+    <text x="32" y="129" fill="#2A1208" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">paid media ops &amp; 133-metric profit intelligence model.</text>
+    <text x="32" y="180" fill="#EEE9DF" font-family="Impact, 'Arial Narrow', 'Segoe UI Black', Arial, sans-serif" font-size="40" font-weight="900">+60% REV</text>
+    <line x1="210" y1="149" x2="210" y2="184" stroke="#101010" stroke-opacity="0.3" stroke-width="1.5"/>
+    <text x="232" y="180" fill="#101010" font-family="Impact, 'Arial Narrow', 'Segoe UI Black', Arial, sans-serif" font-size="40" font-weight="900">5.2× ROAS</text>
+    <line x1="422" y1="149" x2="422" y2="184" stroke="#101010" stroke-opacity="0.3" stroke-width="1.5"/>
+    <text x="442" y="180" fill="#101010" font-family="Impact, 'Arial Narrow', 'Segoe UI Black', Arial, sans-serif" font-size="40" font-weight="900">2× CVR</text>
+  </g>
+
+  <!-- CARD 04: Next Academy & Schools Stack (Dark Editorial) -->
+  <g transform="translate(612, 230)">
+    <rect width="588" height="210" fill="#141312"/>
+    <rect x="0.75" y="0.75" width="586.5" height="208.5" stroke="#2A2824" stroke-width="1.5"/>
+    <text x="32" y="36" fill="#FFB261" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6">04 / EDTECH &amp; KSA SCHOOLS</text>
+    <text x="32" y="78" fill="#EEE9DF" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-1">Next Academy</text>
+    <text x="32" y="108" fill="#9E988E" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">Full LMS, lecturer/ops dashboards &amp; B2B CRM — plus</text>
+    <text x="32" y="129" fill="#9E988E" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">bilingual sites &amp; admissions automation for 4 schools.</text>
+    <g transform="translate(32, 158)">
+      <rect width="98" height="24" fill="#1E1C1A" stroke="#33302B"/>
+      <text x="49" y="16" text-anchor="middle" fill="#EEE9DF" font-family="ui-monospace, monospace" font-size="10">AL-HEJAZ</text>
+      <rect x="108" width="84" height="24" fill="#1E1C1A" stroke="#33302B"/>
+      <text x="150" y="16" text-anchor="middle" fill="#EEE9DF" font-family="ui-monospace, monospace" font-size="10">MADAR</text>
+      <rect x="202" width="118" height="24" fill="#1E1C1A" stroke="#33302B"/>
+      <text x="261" y="16" text-anchor="middle" fill="#EEE9DF" font-family="ui-monospace, monospace" font-size="10">WESTMINSTER</text>
+      <rect x="330" width="82" height="24" fill="#1E1C1A" stroke="#33302B"/>
+      <text x="371" y="16" text-anchor="middle" fill="#FFB261" font-family="ui-monospace, monospace" font-size="10">NASA</text>
+    </g>
+  </g>
+</svg>

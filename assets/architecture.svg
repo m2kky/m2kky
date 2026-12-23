@@ -1,0 +1,36 @@
+<svg width="1200" height="148" viewBox="0 0 1200 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="148" fill="#0B0B0A"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="146.5" stroke="#262420" stroke-width="1.5"/>
+
+  <text x="40" y="34" fill="#8D8981" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2">HOW I WORK — I DON'T START WITH A TOOL. I START WITH A QUESTION.</text>
+
+  <!-- Connector Line -->
+  <line x1="80" y1="78" x2="1120" y2="78" stroke="#2C2A27" stroke-width="2"/>
+  <line x1="80" y1="78" x2="288" y2="78" stroke="#FF5C1B" stroke-width="2"/>
+
+  <!-- 6 Nodes -->
+  <g transform="translate(80, 78)">
+    <circle r="10" fill="#FF5C1B"/>
+    <text x="0" y="32" text-anchor="middle" fill="#EEE9DF" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">01 UNDERSTAND</text>
+  </g>
+  <g transform="translate(288, 78)">
+    <circle r="10" fill="#FF5C1B"/>
+    <text x="0" y="32" text-anchor="middle" fill="#EEE9DF" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">02 QUESTION</text>
+  </g>
+  <g transform="translate(496, 78)">
+    <circle r="9" fill="#0B0B0A" stroke="#FFB261" stroke-width="2.5"/>
+    <text x="0" y="32" text-anchor="middle" fill="#D5CFC4" font-family="ui-monospace, monospace" font-size="11.5" letter-spacing="1.2">03 THINK</text>
+  </g>
+  <g transform="translate(704, 78)">
+    <circle r="9" fill="#0B0B0A" stroke="#EEE9DF" stroke-width="2.5"/>
+    <text x="0" y="32" text-anchor="middle" fill="#D5CFC4" font-family="ui-monospace, monospace" font-size="11.5" letter-spacing="1.2">04 DESIGN</text>
+  </g>
+  <g transform="translate(912, 78)">
+    <circle r="9" fill="#0B0B0A" stroke="#EEE9DF" stroke-width="2.5"/>
+    <text x="0" y="32" text-anchor="middle" fill="#D5CFC4" font-family="ui-monospace, monospace" font-size="11.5" letter-spacing="1.2">05 BUILD</text>
+  </g>
+  <g transform="translate(1120, 78)">
+    <circle r="9" fill="#0B0B0A" stroke="#686158" stroke-width="2.5"/>
+    <text x="0" y="32" text-anchor="middle" fill="#9E988E" font-family="ui-monospace, monospace" font-size="11.5" letter-spacing="1.2">06 EVOLVE</text>
+  </g>
+</svg>

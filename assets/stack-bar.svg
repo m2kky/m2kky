@@ -1,0 +1,46 @@
+<svg width="1200" height="128" viewBox="0 0 1200 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="128" fill="#0B0B0A"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="126.5" stroke="#262420" stroke-width="1.5"/>
+
+  <!-- Row 1: Verified Platforms -->
+  <text x="40" y="42" fill="#8D8981" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.8">PLATFORMS</text>
+
+  <g transform="translate(170, 24)">
+    <rect width="138" height="28" fill="#171614" stroke="#FF5C1B" stroke-width="1"/>
+    <rect x="10" y="10" width="8" height="8" fill="#FF5C1B"/>
+    <text x="27" y="18" fill="#EEE9DF" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">SALLA PARTNER</text>
+  </g>
+  <g transform="translate(320, 24)">
+    <rect width="152" height="28" fill="#171614" stroke="#2F2C27" stroke-width="1"/>
+    <rect x="10" y="10" width="8" height="8" fill="#FFB261"/>
+    <text x="27" y="18" fill="#EEE9DF" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="0.8">SHOPIFY APPS</text>
+  </g>
+  <g transform="translate(484, 24)">
+    <rect width="126" height="28" fill="#171614" stroke="#2F2C27" stroke-width="1"/>
+    <rect x="10" y="10" width="8" height="8" fill="#EEE9DF"/>
+    <text x="27" y="18" fill="#EEE9DF" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="0.8">META APIS</text>
+  </g>
+  <g transform="translate(622, 24)">
+    <rect width="118" height="28" fill="#171614" stroke="#2F2C27" stroke-width="1"/>
+    <rect x="10" y="10" width="8" height="8" fill="#FFB261"/>
+    <text x="27" y="18" fill="#EEE9DF" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="0.8">HUBSPOT</text>
+  </g>
+  <g transform="translate(752, 24)">
+    <rect width="112" height="28" fill="#171614" stroke="#2F2C27" stroke-width="1"/>
+    <rect x="10" y="10" width="8" height="8" fill="#EEE9DF"/>
+    <text x="27" y="18" fill="#EEE9DF" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="0.8">NOTION</text>
+  </g>
+  <g transform="translate(876, 24)">
+    <rect width="124" height="28" fill="#171614" stroke="#2F2C27" stroke-width="1"/>
+    <rect x="10" y="10" width="8" height="8" fill="#FF5C1B"/>
+    <text x="27" y="18" fill="#EEE9DF" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="0.8">WORDPRESS</text>
+  </g>
+  <text x="1160" y="42" text-anchor="end" fill="#686158" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.2">VERIFIED</text>
+
+  <!-- Hairline Divider -->
+  <line x1="40" y1="68" x2="1160" y2="68" stroke="#22201C" stroke-width="1"/>
+
+  <!-- Row 2: Core Engineering Stack -->
+  <text x="40" y="100" fill="#8D8981" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.8">STACK</text>
+  <text x="170" y="100" fill="#D5CFC4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.1">TYPESCRIPT  ·  NEXT.JS  ·  REACT  ·  PYTHON  ·  DJANGO  ·  N8N  ·  CHATWOOT  ·  POSTGRES  ·  REDIS  ·  PRISMA  ·  COOLIFY</text>
+</svg>

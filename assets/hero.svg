@@ -1,0 +1,68 @@
+<svg width="1200" height="430" viewBox="0 0 1200 430" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="0.9" fill="#2C2A27"/>
+    </pattern>
+  </defs>
+
+  <!-- Main Carbon Canvas -->
+  <rect width="1200" height="430" fill="#0B0B0A"/>
+  <rect width="1200" height="430" fill="url(#dots)" opacity="0.55"/>
+
+  <!-- Asymmetric Warm Paper Block on Right -->
+  <rect x="850" y="0" width="350" height="430" fill="#EEE9DF"/>
+  <rect x="850" y="0" width="6" height="430" fill="#FF5C1B"/>
+
+  <!-- Giant Ghost Typography -->
+  <text x="-14" y="395" fill="#171614" font-family="Impact, 'Arial Narrow', 'Segoe UI Black', Arial, sans-serif" font-size="250" font-weight="900" letter-spacing="-8">MEKKY</text>
+
+  <!-- Outer Precision Border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="428.5" stroke="#262420" stroke-width="1.5"/>
+
+  <!-- Left Column: Top Index -->
+  <rect x="48" y="42" width="10" height="10" fill="#FF5C1B"/>
+  <text x="68" y="52" fill="#EEE9DF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="2.2">FORWARD DEPLOYED ENGINEER</text>
+  <line x1="48" y1="70" x2="800" y2="70" stroke="#262420" stroke-width="1"/>
+
+  <!-- Left Column: Bold Editorial Headline -->
+  <text x="46" y="156" fill="#EEE9DF" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-2.4">Muhammed</text>
+  <text x="46" y="220" fill="#FF5C1B" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-2.4">Mekky<tspan fill="#EEE9DF">.</tspan></text>
+
+  <!-- Sub-statement -->
+  <text x="48" y="274" fill="#D5CFC4" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="-0.3">The problem <tspan fill="#FFB261">decides</tspan> the solution.</text>
+  <text x="48" y="306" fill="#8D8981" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5">I build AI systems, full-stack products &amp; growth engines with company teams</text>
+  <text x="48" y="328" fill="#8D8981" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5">— and help agencies win and deliver bigger technical projects.</text>
+
+  <!-- Bottom Meta Bar on Left -->
+  <line x1="48" y1="364" x2="800" y2="364" stroke="#262420" stroke-width="1"/>
+  <text x="48" y="394" fill="#EEE9DF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4">VALUECHAT · CTO</text>
+  <text x="220" y="394" fill="#3F3C36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">/</text>
+  <text x="244" y="394" fill="#EEE9DF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4">NEXT ACADEMY · CTO</text>
+  <text x="448" y="394" fill="#3F3C36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">/</text>
+  <text x="472" y="394" fill="#FFB261" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4">MEKKY STUDIOS</text>
+  <text x="800" y="394" text-anchor="end" fill="#686158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">CAIRO · KSA · REMOTE</text>
+
+  <!-- Right Column: Warm Paper Fact Sheet -->
+  <text x="892" y="52" fill="#686158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="2">INDEX / VERIFIED</text>
+  <line x1="892" y1="70" x2="1158" y2="70" stroke="#CFC7B8" stroke-width="1"/>
+
+  <text x="892" y="128" fill="#101010" font-family="Impact, 'Arial Narrow', 'Segoe UI Black', Arial, sans-serif" font-size="52" font-weight="900">7+ YRS</text>
+  <text x="892" y="150" fill="#686158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.3">ENGINEERING · AI · GROWTH</text>
+  <line x1="892" y1="168" x2="1158" y2="168" stroke="#CFC7B8" stroke-width="1"/>
+
+  <text x="892" y="220" fill="#101010" font-family="Impact, 'Arial Narrow', 'Segoe UI Black', Arial, sans-serif" font-size="52" font-weight="900">284+</text>
+  <text x="892" y="242" fill="#686158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.3">PROJECTS · 263+ CLIENTS</text>
+  <line x1="892" y1="260" x2="1158" y2="260" stroke="#CFC7B8" stroke-width="1"/>
+
+  <text x="892" y="312" fill="#FF5C1B" font-family="Impact, 'Arial Narrow', 'Segoe UI Black', Arial, sans-serif" font-size="52" font-weight="900">5,000+</text>
+  <text x="892" y="334" fill="#686158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.3">TRAINED · 80+ WORKSHOPS</text>
+  <line x1="892" y1="352" x2="1158" y2="352" stroke="#CFC7B8" stroke-width="1"/>
+
+  <!-- Mini System Schematic on Paper -->
+  <circle cx="900" cy="390" r="4" fill="#101010"/>
+  <line x1="904" y1="390" x2="964" y2="390" stroke="#101010" stroke-width="1.5"/>
+  <circle cx="968" cy="390" r="4" fill="#FF5C1B"/>
+  <line x1="972" y1="390" x2="1032" y2="390" stroke="#101010" stroke-width="1.5"/>
+  <circle cx="1036" cy="390" r="4" fill="#101010"/>
+  <text x="1158" y="394" text-anchor="end" fill="#101010" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">22 SYSTEMS</text>
+</svg>
